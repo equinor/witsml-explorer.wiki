@@ -1,11 +1,11 @@
 # Purpose
-This developer community is invited to regular video meeting in order raise topics thats is more effectively discussed live.
+This developer community is invited to regular video meeting in order raise topics thats is more effectively discussed "live".
 Everyone in the community may propose topics in advance.
 
 Equinor is host for the meetings and invitations are sent to known community members.
 
 
-**Live Meeting 4th February 2021 - Minutes of meeting.**
+**Meeting 4th February 2021 - Minutes of meeting.**
 Topics discussed
 1. **Process: From UserStory to Issues- how to break down.**
 - Proposal: One company assigned in charge/lead for each UserStory. Lead company`s developers are responsible to break down into issues. --- 
