@@ -2,8 +2,10 @@
 
 {| class="wikitable"
 |-
-! Team !! Departement !! Team lead 
+! Team !! Departement !! Team lead !! ny kolonne
 |-
-| Team RAD || SIT || Marita Midthaug
+| Team RAD || SIT || Marita Midthaug || det går...
+|-
+| Team RAD || SIT ||<div style="background: darkgrey">Marita Midthaug</div>   || det går...
 |-
 |}
