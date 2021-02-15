@@ -24,10 +24,10 @@
 |Dev <! -- Farnan -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -38,14 +38,14 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/149 Tubular Object - Frontend view]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
@@ -53,24 +53,24 @@
 
 |-
 |[https://github.com/equinor/witsml-explorer/issues/150 Tubular Object - Frontend edit/delete]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -81,38 +81,38 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/151 RISK Object - Frontend view]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/152 RISK Object - Frontend edit/delete]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/143 Formation Marker - API]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -123,38 +123,38 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/153 Formation Marker - Frontend view]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/154 Formation Marker - Frontend edit/delete]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |MudLog Object - API
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -165,38 +165,38 @@
 | <! -- Farnan Development -->
 |-
 |MudLog Object - Frontend view
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |MudLog Object - Frontend edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Message Object - API
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -207,10 +207,10 @@
 | <! -- Farnan Development -->
 |-
 |Message Object - Frontend view
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -221,66 +221,66 @@
 | <! -- Farnan Development -->
 |-
 |Message Object - Frontend edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Trajectory Object - API - Delete, rename and copy
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Trajectory Object - Frontend Rename trajectory
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Trajectory Object - Frontend Delete trajectory stations
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - API
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
@@ -291,210 +291,208 @@
 | <! -- Farnan Development -->
 |-
 |Rig Object - Frontend View
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+|-
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+|-
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
 |Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-|x <! -- SLB Development -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
-| <! -- Kongsberg Interested  -->
-| <! -- Kongsberg Development -->
-| <! -- Farnan Interested  -->
-| <! -- Farnan Development -->
-|-
-|Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
-| <! -- SLB Interested -->
-|x <! -- SLB Development -->
-| <! -- TDE Interested  -->
-| <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
-| <! -- Kongsberg Interested  -->
-| <! -- Kongsberg Development -->
-| <! -- Farnan Interested  -->
-| <! -- Farnan Development -->
-|-
-|Rig Object - edit/delete
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
-| <! -- SLB Interested -->
-|x <! -- SLB Development -->
-| <! -- TDE Interested  -->
-| <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+| <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
