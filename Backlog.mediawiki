@@ -10,7 +10,7 @@
 ! colspan="2" | Farnan
 |-
 |
-|Interest <! -- AkerBP -->
+|Int <! -- AkerBP -->
 |Dev <! -- AkerBP -->
 |Int <! -- SLB -->
 |Dev <! -- SLB -->
