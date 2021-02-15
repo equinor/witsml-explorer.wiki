@@ -1,0 +1,9 @@
+
+
+{| class="wikitable"
+|-
+! Team !! Departement !! Team lead 
+|-
+| Team RAD || SIT || Marita Midthaug
+|-
+|}
