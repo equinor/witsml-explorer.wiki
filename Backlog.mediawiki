@@ -66,7 +66,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|RISK Object - API
+|[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -80,7 +80,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|RISK Object - Frontend view
+|[https://github.com/equinor/witsml-explorer/issues/151 RISK Object - Frontend view]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
