@@ -2,23 +2,581 @@
 |+ style="caption-side:bottom; color:#e76700;"|''
 |-
 ! <b> Backlog Item Overview </b>
-!  AkerBP 
-! Schlumberger
-! TDE
-! Equinor
-! KDI
-! Farnan
-! Energistics
+! colspan="2" | AkerBP 
+! colspan="2" | Schlumberger
+! colspan="2" | TDE
+! colspan="2" | Equinor
+! colspan="2" | KDI
+! colspan="2" | Farnan
+! colspan="2" | Energistics
+|-
+|
+|Interest <! -- AkerBP -->
+|Dev <! -- AkerBP -->
+|Interest <! -- SLB -->
+|Dev <! -- SLB -->
+|Interest <! -- TDE -->
+|Dev <! -- TDE -->
+|Interest <! -- Equinor -->
+|Dev <! -- Equinor -->
+|Interest <! -- Kongsberg -->
+|Dev <! -- Kongsberg -->
+|Interest <! -- Farnan -->
+|Dev <! -- Farnan -->
+|Interest  <! -- Energistics -->
+|Dev <! -- Energistics -->
 |-
 |Tubular Object - API
-|x
-|
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
 |-
 |Tubular Object - Frontend view
-|x
-|
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+
 |-
 |Tubular Object - Frontend edit/delete
-|x 
-|
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|RISK Object - API
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|RISK Object - Frontend view
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|RISK Object - Frontend edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Formation Marker - API
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Formation Marker - Frontend view
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Formation Marker - Frontend edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|MudLog Object - API
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|MudLog Object - Frontend view
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|MudLog Object - Frontend edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Message Object - API
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Message Object - Frontend view
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Message Object - Frontend edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Trajectory Object - API - Delete, rename and copy
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Trajectory Object - Frontend Rename trajectory
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Trajectory Object - Frontend Delete trajectory stations
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - API
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - Frontend View
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+|Rig Object - edit/delete
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+|x <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+|x <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+| <! -- Energistics Interested  -->
+| <! -- Energistics Development -->
+|-
+
+
+
+
+
+
+
+
 |}
