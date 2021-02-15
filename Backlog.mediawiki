@@ -150,7 +150,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|MudLog Object - API
+|[https://github.com/equinor/witsml-explorer/issues/141 MudLog Object - API]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -164,7 +164,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|MudLog Object - Frontend view
+|[https://github.com/equinor/witsml-explorer/issues/155 MudLog Object - Frontend view]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
