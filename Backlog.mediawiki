@@ -37,7 +37,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/149 Tubular Object - Frontend view
+|[https://github.com/equinor/witsml-explorer/issues/149 Tubular Object - Frontend view]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
