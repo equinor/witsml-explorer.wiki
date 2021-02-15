@@ -52,7 +52,7 @@
 | <! -- Farnan Development -->
 
 |-
-|Tubular Object - Frontend edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/150 Tubular Object - Frontend edit/delete]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
