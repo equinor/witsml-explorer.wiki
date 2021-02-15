@@ -4,7 +4,7 @@
 |-
 ! Team !! Departement !! Team lead !! ny kolonne
 |-
-| Team RAD || SIT || Marita Midthaug || det går...
+| Team RAD || SIT || Marita Midthaug || [https://github.com/equinor/witsml-explorer/issues/146 UserStory Test] 
 |-
 | Team RAD || SIT ||<div style="background: darkgrey">Marita Midthaug</div>   || det går...
 |-
