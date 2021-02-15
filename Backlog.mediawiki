@@ -94,7 +94,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|RISK Object - Frontend edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/152 RISK Object - Frontend edit/delete]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -108,7 +108,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Formation Marker - API
+|[https://github.com/equinor/witsml-explorer/issues/143 Formation Marker - API]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -122,7 +122,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Formation Marker - Frontend view
+|[https://github.com/equinor/witsml-explorer/issues/153 Formation Marker - Frontend view]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -136,7 +136,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Formation Marker - Frontend edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/154 Formation Marker - Frontend edit/delete]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
