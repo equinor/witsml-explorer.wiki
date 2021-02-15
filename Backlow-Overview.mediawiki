@@ -26,7 +26,7 @@
 |Interest  <! -- Energistics -->
 |Dev <! -- Energistics -->
 |-
-|Tubular Object - API
+|[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
