@@ -10,15 +10,15 @@
 ! Farnan
 ! Energistics
 |-
-|Orange
-|Butter
+|Tubular Object - API
+|x
 |
 |-
-|Pear
-|Pie
+|Tubular Object - Frontend view
+|x
 |
 |-
-|Apple
-|Ice cream 
+|Tubular Object - Frontend edit/delete
+|x 
 |
 |}
