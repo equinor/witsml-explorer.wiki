@@ -374,7 +374,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|https://github.com/equinor/witsml-explorer/issues/175 Copy/Paste Wellbore (inter/multi server)]
+|[https://github.com/equinor/witsml-explorer/issues/175 Copy/Paste Wellbore (inter/multi server)]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
