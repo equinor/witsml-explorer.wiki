@@ -178,7 +178,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|MudLog Object - Frontend edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/162 MudLog Object - Frontend edit/delete]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -192,7 +192,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Message Object - API
+|[https://github.com/equinor/witsml-explorer/issues/140 Message Object - API]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
