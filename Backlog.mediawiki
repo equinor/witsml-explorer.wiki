@@ -206,7 +206,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Message Object - Frontend view
+|[https://github.com/equinor/witsml-explorer/issues/163 Message Object - Frontend view]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -220,7 +220,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Message Object - Frontend edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/164 Message Object - Frontend edit/delete]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -234,7 +234,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Trajectory Object - API - Delete, rename and copy
+|[https://github.com/equinor/witsml-explorer/issues/165 Trajectory Object - API - Delete, rename and copy]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -248,7 +248,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Trajectory Object - Frontend Rename trajectory
+|[https://github.com/equinor/witsml-explorer/issues/166 Trajectory Object - Frontend Rename trajectory]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
