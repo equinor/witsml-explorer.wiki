@@ -472,6 +472,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
+|[https://github.com/equinor/witsml-explorer/issues/182 Update LOG attributes in property window]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
