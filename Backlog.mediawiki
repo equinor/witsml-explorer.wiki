@@ -486,7 +486,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/183 Update TRAJECTORY attributes in property winw
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
