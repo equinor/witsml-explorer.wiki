@@ -444,7 +444,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/180 Simple squiggly line log curve viewer]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -458,7 +458,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/181 WELLBORE Update attributes in property window]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
