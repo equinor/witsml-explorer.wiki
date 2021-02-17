@@ -500,8 +500,34 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-
-
+|[https://github.com/equinor/witsml-explorer/issues/184 Update MNEMONIC attributes in property window]
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+|-
+|[https://github.com/equinor/witsml-explorer/issues/185 Update RIG attributes in property window]
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+|-
 
 
 
