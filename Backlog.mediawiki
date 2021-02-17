@@ -388,7 +388,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/176 Copy multiple Logs to other Wellbore]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -402,7 +402,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/177 Visualize Live data]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -416,7 +416,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/178 View Live Array Data]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -430,7 +430,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|Rig Object - edit/delete
+|[https://github.com/equinor/witsml-explorer/issues/179 Batch Update on Attributes]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
