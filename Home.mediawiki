@@ -9,8 +9,8 @@
 ! colspan="2" | KDI
 ! colspan="2" | Farnan
 |-
-|
-|
+| Usertory <! -- Overview -->
+| MStone
 |Int <! -- AkerBP -->
 |Dev <! -- AkerBP -->
 |Int <! -- SLB -->
@@ -25,7 +25,7 @@
 |Dev <! -- Farnan -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/6 MS] 
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
