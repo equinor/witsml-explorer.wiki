@@ -9,7 +9,7 @@
 ! colspan="2" | KDI
 ! colspan="2" | Farnan
 |-
-| Usertory <! -- Overview -->
+| User story <! -- Overview -->
 | 
 |Int <! -- AkerBP -->
 |Dev <! -- AkerBP -->
