@@ -10,7 +10,7 @@
 ! colspan="2" | Farnan
 |-
 | Usertory <! -- Overview -->
-| MStone
+| 
 |Int <! -- AkerBP -->
 |Dev <! -- AkerBP -->
 |Int <! -- SLB -->
