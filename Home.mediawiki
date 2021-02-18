@@ -86,7 +86,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/151 RISK Object - Frontend view]
-|[https://github.com/equinor/witsml-explorer/milestone/37 ms37]
+|[https://github.com/equinor/witsml-explorer/milestone/37 m37]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -101,7 +101,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/152 RISK Object - Frontend edit/delete]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/36 m36]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -116,7 +116,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/143 Formation Marker - API]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/38 m38]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -131,7 +131,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/153 Formation Marker - Frontend view]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/35 m35]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -146,7 +146,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/154 Formation Marker - Frontend edit/delete]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/34 m34]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -191,7 +191,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/162 MudLog Object - Frontend edit/delete]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/32 m32]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -206,7 +206,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/140 Message Object - API]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/3 ms3]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -221,7 +221,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/163 Message Object - Frontend view]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/31 m31]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -236,7 +236,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/164 Message Object - Frontend edit/delete]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/30 m30]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -251,7 +251,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/165 Trajectory Object - API - Delete, rename and copy]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/28 m28]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -266,7 +266,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/166 Trajectory Object - Frontend Rename trajectory]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/29 m29]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -281,7 +281,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/167 Trajectory Object - Frontend Delete trajectory stations]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/27 m27]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -296,7 +296,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/168 Rig Object - API]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/26 m26]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -311,7 +311,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/169 Rig Object - Frontend View]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/25 m25]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -326,7 +326,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/170 Rig Object - Frontend Edit/Delete]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/24 m24]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -341,7 +341,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/171 General - Improved Logging]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/23 m23]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -356,7 +356,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/172 General - Progress View]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/22 m22]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -371,7 +371,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/173 Export Multiple Logs to CSV (excel)]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/21 m21]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -386,7 +386,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/174 Export Multiple Logs to CSV (excel)]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/20 m20]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -401,7 +401,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/175 Copy/Paste Wellbore (inter/multi server)]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/19 m19]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -416,7 +416,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/176 Copy multiple Logs to other Wellbore]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/18 m18]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -431,7 +431,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/177 Visualize Live data]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/17 m17]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -446,7 +446,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/178 View Live Array Data]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/16 m16]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -461,7 +461,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/179 Batch Update on Attributes]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/15 m15]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -476,7 +476,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/180 Simple squiggly line log curve viewer]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/14 m14]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -491,7 +491,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/181 WELLBORE Update attributes in property window]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/13 m13]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -506,7 +506,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/182 Update LOG attributes in property window]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/12 m12]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -521,7 +521,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/183 Update TRAJECTORY attributes in property window]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/11 m11]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -536,7 +536,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/184 Update MNEMONIC attributes in property window]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/10 m10]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -551,7 +551,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/185 Update RIG attributes in property window]
-|
+|[https://github.com/equinor/witsml-explorer/milestone/9 ms9]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
