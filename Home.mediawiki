@@ -25,7 +25,7 @@
 |Dev <! -- Farnan -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/6 MS6] 
+|[https://github.com/equinor/witsml-explorer/milestone/6 ms6] 
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -40,7 +40,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/149 Tubular Object - Frontend view]
-|[https://github.com/equinor/witsml-explorer/milestone/7 MS7]
+|[https://github.com/equinor/witsml-explorer/milestone/7 ms7]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -56,7 +56,7 @@
 
 |-
 |[https://github.com/equinor/witsml-explorer/issues/150 Tubular Object - Frontend edit/delete]
-|[https://github.com/equinor/witsml-explorer/milestone/8 MS8]
+|[https://github.com/equinor/witsml-explorer/milestone/8 ms8]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -71,7 +71,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/4 MS4]
+|[https://github.com/equinor/witsml-explorer/milestone/4 ms4]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -86,7 +86,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/151 RISK Object - Frontend view]
-|[https://github.com/equinor/witsml-explorer/milestone/37 MS37]
+|[https://github.com/equinor/witsml-explorer/milestone/37 ms37]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
