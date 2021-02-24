@@ -28,7 +28,7 @@
 |[https://github.com/equinor/witsml-explorer/milestone/6 ms6] 
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-|x <! -- SLB Interested -->
+| <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
