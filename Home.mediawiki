@@ -440,8 +440,8 @@
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
-| <! -- Kongsberg Interested  -->
-| <! -- Kongsberg Development -->
+|x <! -- Kongsberg Interested  -->
+|x <! -- Kongsberg Development -->
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
