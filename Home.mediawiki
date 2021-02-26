@@ -462,8 +462,8 @@
 |-
 |[https://github.com/equinor/witsml-explorer/issues/179 Batch Update on Attributes]
 |[https://github.com/equinor/witsml-explorer/milestone/15 m15]
-| <! -- AkerBP Interested -->
-| <! -- AkerBP Development -->
+|x <! -- AkerBP Interested -->
+|x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
