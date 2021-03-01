@@ -524,7 +524,7 @@
 |[https://github.com/equinor/witsml-explorer/milestone/11 m11]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-| <! -- SLB Interested -->
+|x <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
