@@ -254,7 +254,7 @@
 |[https://github.com/equinor/witsml-explorer/milestone/28 m28]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-| <! -- SLB Interested -->
+|x <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
@@ -269,7 +269,7 @@
 |[https://github.com/equinor/witsml-explorer/milestone/29 m29]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-| <! -- SLB Interested -->
+|x <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
@@ -284,7 +284,7 @@
 |[https://github.com/equinor/witsml-explorer/milestone/27 m27]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-| <! -- SLB Interested -->
+|x <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
