@@ -360,7 +360,7 @@
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
-| <! -- SLB Development -->
+|x <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
