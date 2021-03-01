@@ -359,8 +359,8 @@
 |[https://github.com/equinor/witsml-explorer/milestone/22 m22]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
-| <! -- SLB Interested -->
-|x <! -- SLB Development -->
+|x <! -- SLB Interested -->
+| <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
