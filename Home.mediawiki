@@ -431,7 +431,7 @@
 | <! -- Farnan Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/177 Visualize Live data]
-|[https://github.com/equinor/witsml-explorer/milestone/17 m17]
+|[https://github.com/equinor/witsml-explorer/milestone/17 m17 COMPLETED]
 |x <! -- AkerBP Interested -->
 |x <! -- AkerBP Development -->
 | <! -- SLB Interested -->
