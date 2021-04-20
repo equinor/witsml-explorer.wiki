@@ -385,7 +385,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/174 Import Multiple Logs to CSV (excel)]
+|[https://github.com/equinor/witsml-explorer/issues/174 Import Multiple Logs from CSV (excel)]
 |[https://github.com/equinor/witsml-explorer/milestone/20 m20]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
