@@ -370,7 +370,7 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/173 Export Multiple Logs to CSV (excel)]
+|[https://github.com/equinor/witsml-explorer/issues/173 Export Log to CSV (excel)]
 |[https://github.com/equinor/witsml-explorer/milestone/21 m21]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
