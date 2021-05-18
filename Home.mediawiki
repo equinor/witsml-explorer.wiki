@@ -565,15 +565,15 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/185 Update RIG attributes in property window]
-|[https://github.com/equinor/witsml-explorer/milestone/9 ms9]
-| <! -- AkerBP Interested -->
-| <! -- AkerBP Development -->
-|x <! -- SLB Interested -->
+|[https://github.com/equinor/witsml-explorer/issues/392 Visualise active curves]
+|[https://github.com/equinor/witsml-explorer/milestone/39 ms39]
+|X <! -- AkerBP Interested -->
+|X <! -- AkerBP Development -->
+| <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
+| <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
 | <! -- Kongsberg Interested  -->
 | <! -- Kongsberg Development -->
