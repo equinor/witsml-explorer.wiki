@@ -565,7 +565,21 @@
 | <! -- Farnan Interested  -->
 | <! -- Farnan Development -->
 |-
-
+|[https://github.com/equinor/witsml-explorer/issues/185 Update RIG attributes in property window]
+|[https://github.com/equinor/witsml-explorer/milestone/9 ms9]
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+|x <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- Kongsberg Interested  -->
+| <! -- Kongsberg Development -->
+| <! -- Farnan Interested  -->
+| <! -- Farnan Development -->
+|-
 
 
 
