@@ -64,7 +64,7 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/4 ms4 Ongoing]
+|[https://github.com/equinor/witsml-explorer/milestone/4 ms4 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -103,7 +103,7 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/143 Formation Marker - API]
-|[https://github.com/equinor/witsml-explorer/milestone/38 m38 Ongoing]
+|[https://github.com/equinor/witsml-explorer/milestone/38 m38 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -337,7 +337,7 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/174 Import Log from CSV (excel)]
-|[https://github.com/equinor/witsml-explorer/milestone/20 m20 Ongoing]
+|[https://github.com/equinor/witsml-explorer/milestone/20 m20 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
