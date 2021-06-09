@@ -1,7 +1,7 @@
 How to use this table
-*Each company indicates which user stories of interest by putting an "x" in relevant <Company> Int column.
-*Each company indicates which user stories they will assign developer resources in relevant <Company> Dev column
-*Write "LEAD" in <Company> Int column, when your company takes responsibility to specify User Story scope and requirements, and approve Pull Requests.    
+*Each company indicates which user stories of interest by putting an "x" in respective Company "Int" column.
+*Each company indicates which user stories they will assign developer resources in respective Company "Dev" column
+*Write "LEAD" in respective Company "Int" column, when your company takes responsibility to specify User Story scope and requirements, and approve Pull Requests.    
 
 {| class="wikitable"
 |+ style="caption-side:bottom; color:#e76700;"|''
