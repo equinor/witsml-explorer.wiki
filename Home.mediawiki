@@ -64,15 +64,15 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/4 ms4]
+|[https://github.com/equinor/witsml-explorer/milestone/4 ms4 Ongoing]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+|LEAD <! -- Equinor Interested  -->
+|Yes <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
@@ -103,15 +103,15 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/143 Formation Marker - API]
-|[https://github.com/equinor/witsml-explorer/milestone/38 m38]
+|[https://github.com/equinor/witsml-explorer/milestone/38 m38 Ongoing]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+|LEAD <! -- Equinor Interested  -->
+|Yes <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
@@ -142,15 +142,15 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/141 MudLog Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/5 ms5]
+|[https://github.com/equinor/witsml-explorer/milestone/5 ms5 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+|LEAD <! -- Equinor Interested  -->
+|Yes <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
@@ -181,15 +181,15 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/140 Message Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/3 ms3]
+|[https://github.com/equinor/witsml-explorer/milestone/3 ms3 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+|LEAD <! -- Equinor Interested  -->
+|Yes <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
@@ -324,27 +324,27 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/173 Export Log to CSV (excel)]
-|[https://github.com/equinor/witsml-explorer/milestone/21 m21]
+|[https://github.com/equinor/witsml-explorer/milestone/21 m21 Completed]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 |x <! -- TDE Interested  -->
-|x <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
+|Yes <! -- TDE Development -->
+|LEAD <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/174 Import Multiple Logs from CSV (excel)]
-|[https://github.com/equinor/witsml-explorer/milestone/20 m20]
+|[https://github.com/equinor/witsml-explorer/issues/174 Import Log from CSV (excel)]
+|[https://github.com/equinor/witsml-explorer/milestone/20 m20 Ongoing]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 |x <! -- TDE Interested  -->
-|x <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
+|Yes <! -- TDE Development -->
+|LEAD <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
