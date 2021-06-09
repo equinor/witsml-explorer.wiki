@@ -24,15 +24,15 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 |Dev <! -- KDI -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/6 ms6] 
+|[https://github.com/equinor/witsml-explorer/milestone/6 ms6 ONGOING] 
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
-|x <! -- Equinor Development -->
+|LEAD <! -- Equinor Interested  -->
+|Yes <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
