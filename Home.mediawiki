@@ -324,7 +324,7 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/173 Export Log to CSV (excel)]
-|[https://github.com/equinor/witsml-explorer/milestone/21 m21 Completed]
+|[https://github.com/equinor/witsml-explorer/milestone/21 m21 COMPLETED]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -377,8 +377,8 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 |-
 |[https://github.com/equinor/witsml-explorer/issues/177 Visualize Live data]
 |[https://github.com/equinor/witsml-explorer/milestone/17 m17 COMPLETED]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+|LEAD <! -- AkerBP Interested -->
+|Yes <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
@@ -493,9 +493,9 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/392 Visualise active curves]
-|[https://github.com/equinor/witsml-explorer/milestone/39 ms39]
-|X <! -- AkerBP Interested -->
-|X <! -- AkerBP Development -->
+|[https://github.com/equinor/witsml-explorer/milestone/39 ms39 ONGOING]
+|LEAD <! -- AkerBP Interested -->
+|Yes <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
