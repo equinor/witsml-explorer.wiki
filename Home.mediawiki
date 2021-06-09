@@ -402,9 +402,9 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/179 Batch Update on Attributes]
-|[https://github.com/equinor/witsml-explorer/milestone/15 m15]
-|x <! -- AkerBP Interested -->
-|x <! -- AkerBP Development -->
+|[https://github.com/equinor/witsml-explorer/milestone/15 m15 ONGOING]
+|LEAD <! -- AkerBP Interested -->
+|YES <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
@@ -412,7 +412,7 @@ Each company to indicate which user stories of interest by putting an "x" in rel
 |x <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
 |x <! -- KDI Interested  -->
-|x <! -- KDI Development -->
+|YES <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/180 Simple squiggly line log curve viewer]
 |[https://github.com/equinor/witsml-explorer/milestone/14 m14]
