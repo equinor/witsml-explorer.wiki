@@ -235,6 +235,19 @@ How to use this table
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
+|[https://github.com/equinor/witsml-explorer/issues/166 Trajectory Object - Frontend Create trajectory]
+|[https://github.com/equinor/witsml-explorer/milestone/29 m29]
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+|x <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- KDI Interested  -->
+| <! -- KDI Development -->
+|-
 |[https://github.com/equinor/witsml-explorer/issues/166 Trajectory Object - Frontend Rename trajectory]
 |[https://github.com/equinor/witsml-explorer/milestone/29 m29]
 | <! -- AkerBP Interested -->
