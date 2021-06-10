@@ -223,7 +223,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/165 Trajectory Object - API - Create, Delete, rename and copy]
-|[https://github.com/equinor/witsml-explorer/milestone/28 m28 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/28 m28 ONGOING (Create)]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
