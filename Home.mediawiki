@@ -367,8 +367,8 @@ How to use this table
 |-
 |[https://github.com/equinor/witsml-explorer/issues/176 Copy multiple Logs to other Wellbore]
 |[https://github.com/equinor/witsml-explorer/milestone/18 m18]
-| <! -- AkerBP Interested -->
-| <! -- AkerBP Development -->
+|LEAD <! -- AkerBP Interested -->
+|Yes <! -- AkerBP Development -->
 | <! -- SLB Interested -->
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
