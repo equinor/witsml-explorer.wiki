@@ -405,7 +405,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/179 Batch Update on Attributes]
-|[https://github.com/equinor/witsml-explorer/milestone/15 m15 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/15 m15 COMPLETED]
 |LEAD <! -- AkerBP Interested -->
 |YES <! -- AkerBP Development -->
 | <! -- SLB Interested -->
