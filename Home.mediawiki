@@ -27,7 +27,7 @@ How to use this table
 |Dev <! -- KDI -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/148 Tubular Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/6 ms6 ONGOING] 
+|[https://github.com/equinor/witsml-explorer/milestone/6 m6 ONGOING] 
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -40,7 +40,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/149 Tubular Object - Frontend view]
-|[https://github.com/equinor/witsml-explorer/milestone/7 ms7]
+|[https://github.com/equinor/witsml-explorer/milestone/7 m7]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -54,7 +54,7 @@ How to use this table
 
 |-
 |[https://github.com/equinor/witsml-explorer/issues/150 Tubular Object - Frontend edit/delete]
-|[https://github.com/equinor/witsml-explorer/milestone/8 ms8]
+|[https://github.com/equinor/witsml-explorer/milestone/8 m8]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -67,7 +67,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/142 RISK Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/4 ms4 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/4 m4 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -145,7 +145,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/141 MudLog Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/5 ms5 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/5 m5 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -184,7 +184,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/140 Message Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/3 ms3 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/3 m3 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -496,7 +496,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/185 Update RIG attributes in property window]
-|[https://github.com/equinor/witsml-explorer/milestone/9 ms9]
+|[https://github.com/equinor/witsml-explorer/milestone/9 m9]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
@@ -509,7 +509,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/392 Visualise active curves]
-|[https://github.com/equinor/witsml-explorer/milestone/39 ms39 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/39 m39 ONGOING]
 |LEAD <! -- AkerBP Interested -->
 |Yes <! -- AkerBP Development -->
 | <! -- SLB Interested -->
