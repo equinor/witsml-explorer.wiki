@@ -522,7 +522,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/392 Visualise active curves]
-|[https://github.com/equinor/witsml-explorer/milestone/39 m39 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/39 m39 COMPLETED]
 |LEAD <! -- AkerBP Interested -->
 |Yes <! -- AkerBP Development -->
 | <! -- SLB Interested -->
