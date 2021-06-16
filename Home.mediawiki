@@ -204,7 +204,7 @@ How to use this table
 | <! -- SLB Development -->
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
-|x <! -- Equinor Interested  -->
+|LEAD <! -- Equinor Interested  -->
 |x <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
