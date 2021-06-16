@@ -547,7 +547,7 @@ How to use this table
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/470 Auto refresh on active logs]
+|[https://github.com/equinor/witsml-explorer/issues/478 Auto refresh on active logs]
 |[https://github.com/equinor/witsml-explorer/milestone/43 m43 ]
 |LEAD <! -- AkerBP Interested -->
 |Yes <! -- AkerBP Development -->
