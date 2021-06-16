@@ -184,7 +184,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/140 Message Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/3 m3 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/3 m3 COMPLETED]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
