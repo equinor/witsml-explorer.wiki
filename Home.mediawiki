@@ -560,6 +560,19 @@ How to use this table
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
+|[https://github.com/equinor/witsml-explorer/issues/350 Refactor Query code]
+|[https://github.com/equinor/witsml-explorer/milestone/44 m44 ]
+|X <! -- AkerBP Interested -->
+|X <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|X<! -- Equinor Interested  -->
+|X <! -- Equinor Development -->
+|X <! -- KDI Interested  -->
+|Lead <! -- KDI Development -->
+|-
 
 
 
