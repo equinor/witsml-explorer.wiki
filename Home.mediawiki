@@ -534,6 +534,19 @@ How to use this table
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
+|[https://github.com/equinor/witsml-explorer/issues/392 Adjustable sidebar width]
+|[https://github.com/equinor/witsml-explorer/milestone/42 m42 ]
+|LEAD <! -- AkerBP Interested -->
+|Yes <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|X<! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- KDI Interested  -->
+| <! -- KDI Development -->
+|-
 
 
 
