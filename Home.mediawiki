@@ -444,7 +444,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/181 WELLBORE Frontend Update attributes in property window]
-|[https://github.com/equinor/witsml-explorer/milestone/13 m13]
+|[https://github.com/equinor/witsml-explorer/milestone/13 m13 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
@@ -453,11 +453,11 @@ How to use this table
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
-|x <! -- KDI Interested  -->
-|x <! -- KDI Development -->
+|LEAD <! -- KDI Interested  -->
+|YES <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/456 WELLBORE API Update attributes]
-|[https://github.com/equinor/witsml-explorer/milestone/40 m40]
+|[https://github.com/equinor/witsml-explorer/milestone/40 m40 ONGOING]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
@@ -561,7 +561,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/350 Refactor Query code]
-|[https://github.com/equinor/witsml-explorer/milestone/44 m44 ]
+|[https://github.com/equinor/witsml-explorer/milestone/44 m44 COMPLETED]
 |X <! -- AkerBP Interested -->
 |X <! -- AkerBP Development -->
 | <! -- SLB Interested -->
