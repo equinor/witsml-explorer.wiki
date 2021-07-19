@@ -586,8 +586,8 @@ How to use this table
 |X <! -- KDI Interested  -->
 |<! -- KDI Development -->
 |-
-|[https://github.com/equinor/witsml-explorer/issues/484 Console app]
-|[https://github.com/equinor/witsml-explorer/milestone/48 m48 ]
+|[https://github.com/equinor/witsml-explorer/issues/549 Console app]
+|[https://github.com/equinor/witsml-explorer/milestone/48 m48 ONGOING]
 |X <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |X <! -- SLB Interested -->
