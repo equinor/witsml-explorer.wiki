@@ -353,8 +353,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/174 Import Log from CSV (excel)]
-[https://github.com/equinor/witsml-explorer/issues/558 Import Log from CSV -extended features (excel)]
-|[https://github.com/equinor/witsml-explorer/milestone/20 m20 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/20 m20 V1 Completed]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -362,6 +361,20 @@ How to use this table
 |x <! -- TDE Interested  -->
 |Yes <! -- TDE Development -->
 |LEAD <! -- Equinor Interested  -->
+| <! -- Equinor Development -->
+| <! -- KDI Interested  -->
+| <! -- KDI Development -->
+|-
+
+|[https://github.com/equinor/witsml-explorer/issues/558 Import Log from CSV -extended features (excel)]
+|[https://github.com/equinor/witsml-explorer/milestone/20 m20 V2 PROPOSED]
+| <! -- AkerBP Interested -->
+| <! -- AkerBP Development -->
+| <! -- SLB Interested -->
+| <! -- SLB Development -->
+| <! -- TDE Interested  -->
+| <! -- TDE Development -->
+|x <! -- Equinor Interested  -->
 | <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
