@@ -623,7 +623,7 @@ How to use this table
 | <! -- TDE Development -->
 |X<! -- Equinor Interested  -->
 |Lead <! -- Equinor Development -->
-|X <! -- KDI Interested  -->
+|<! -- KDI Interested  -->
 |<! -- KDI Development -->
 |-
 
