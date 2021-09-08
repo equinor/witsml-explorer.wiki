@@ -471,7 +471,7 @@ How to use this table
 |YES <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/456 WELLBORE API Update attributes]
-|[https://github.com/equinor/witsml-explorer/milestone/40 m40 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/40 m40 COMPLETED]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
