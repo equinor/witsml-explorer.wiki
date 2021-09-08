@@ -614,7 +614,7 @@ How to use this table
 |<! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/549 wbGeometry Object]
-|[https://github.com/equinor/witsml-explorer/milestone/48 m]
+|[https://github.com/equinor/witsml-explorer/milestone/50 m50]
 |X <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |X <! -- SLB Interested -->
