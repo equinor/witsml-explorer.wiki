@@ -1,5 +1,7 @@
 This table is part of acceptance criteria for user story: [https://github.com/equinor/witsml-explorer/issues/687 Well object - extend support to "all" witsml well properties in frontend"]
 
+[https://github.com/equinor/witsml-explorer/blob/main/Resources/Xsd/grp_well.xsd witsml well definition]
+
 {| class="wikitable"
 |+ style="caption-side:bottom; color:#e76700;"|''
 |-
