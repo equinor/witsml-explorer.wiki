@@ -1,3 +1,4 @@
+This table is part of acceptance criteria for user story #687
 
 {| class="wikitable"
 |+ style="caption-side:bottom; color:#e76700;"|''
