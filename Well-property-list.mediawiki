@@ -1,0 +1,80 @@
+
+{| class="wikitable"
+|+ style="caption-side:bottom; color:#e76700;"|''
+|-
+! colspan="1" | Property
+! colspan="1" | Description 
+! colspan="1" | Requirement (Yes)
+|-
+| nameLegal 
+| Legal name of the well
+| 
+|-
+| numLicense 
+| License number of well
+| 
+|-
+| numGovt
+| Government assigned well number
+| 
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|-
+| Prop 
+| Desc
+| Req
+|}
