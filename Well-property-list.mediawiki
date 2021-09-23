@@ -28,47 +28,47 @@
 |-
 | country 
 | Desc
-| Req
+| 
 |-
 | state 
 | State or province in which well is located
-| Req
+| 
 |-
 | county 
 | County in which the well is located
-| Req
+| 
 |-
 | region 
 | Geo-political region
-| Req
+| 
 |-
 | district 
 | Geo-political district name
-| Req
+| 
 |-
 | block 
 | Block name in which well is located
-| Req
+| 
 |-
 | timeZone 
 | The time zone in which well is located
-| Req
+| Supported
 |-
 | operator 
 | Operator company name
-| Req
+| Supported
 |-
 | operatorDiv
 | Division of operator company
-| Req
+| 
 |-
 | pcInterest 
 | Interest for Operator. Commonly in percent.
-| Req
+| 
 |-
 | numAPI 
 | American Petroleum Institute well number
-| Req
+| 
 |-
 | statusWell 
 | POSC Well status
@@ -80,39 +80,39 @@
 |-
 | fluidWell 
 | POSC well fluid.
-| Req
+| 
 |-
 | directionWell 
 | POSC well direction
-| Req
+| 
 |-
 | dTimSpud 
 | Date and time at which well was spudded
-| Req
+| 
 |-
 | dTimPa 
 | Date and time at which well was plugged and abandoned
-| Req
+| 
 |-
 | wellheadElevation 
 | Elevation of wellhead relative to a wellDatum
-| Req
+| 
 |-
 | wellDatum 
 | A vertical datum to which elevations and depths are referenced
-| Req
+| 
 |-
 | groundElevation 
 | Elevation of ground level (land rigs)
-| Req
+| 
 |-
 | waterDepth 
 | Depth of water (not land rigs)
-| Req
+| 
 |-
 | wellLocation 
 | the 2D coordinates...
-| Req
+| 
 |-
 | wellPublicLandSurveySystemLocation 
 | Township, section, range, quarte..
@@ -120,11 +120,27 @@
 |-
 | referencePoint 
 | Defines a reference point within the context of the well
-| Req
+| 
 |-
 | wellCRS 
 | A coordinate reference system that was used within the context of this well.
-| Req
+| 
+|-
+| commonData.dTimCreation 
+| 
+| Supported
+|-
+| commonData.dTimLastChange 
+| 
+| Supported
+|-
+| commonData.itemState 
+| 
+| Supported
+|-
+| commonData.defaultDatum 
+| 
+| 
 |-
 
 |}
