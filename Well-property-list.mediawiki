@@ -31,7 +31,7 @@ This table is part of acceptance criteria for user story: [https://github.com/eq
 |-
 | country 
 | Desc
-| 
+| AkerBP req
 |-
 | state 
 | State or province in which well is located
@@ -103,7 +103,19 @@ This table is part of acceptance criteria for user story: [https://github.com/eq
 |-
 | wellDatum 
 | A vertical datum to which elevations and depths are referenced
-| 
+| AkerBP req
+|-
+| wellDatum.name 
+| A vertical datum to which elevations and depths are referenced
+| AkerBP req
+|-
+| wellDatum.code
+| A vertical datum to which elevations and depths are referenced
+| AkerBP req
+|-
+| wellDatum.elevation 
+| A vertical datum to which elevations and depths are referenced
+| AkerBP req
 |-
 | groundElevation 
 | Elevation of ground level (land rigs)
@@ -111,11 +123,35 @@ This table is part of acceptance criteria for user story: [https://github.com/eq
 |-
 | waterDepth 
 | Depth of water (not land rigs)
-| 
+| AkerBP req
 |-
 | wellLocation 
 | the 2D coordinates...
-| 
+| AkerBP req
+|-
+| wellLocation.latitute 
+| the 2D coordinates...
+| AkerBP req
+|-
+| wellLocation.longitude 
+| the 2D coordinates...
+| AkerBP req
+|-
+| wellLocation.easting 
+| the 2D coordinates...
+| AkerBP req
+|-
+| wellLocation.northing 
+| the 2D coordinates...
+| AkerBP req
+|-
+| wellLocation.localX 
+| the 2D coordinates...
+| AkerBP req
+|-
+| wellLocation.localY 
+| the 2D coordinates...
+| AkerBP req
 |-
 | wellPublicLandSurveySystemLocation 
 | Township, section, range, quarte..
