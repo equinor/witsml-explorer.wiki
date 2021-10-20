@@ -31,7 +31,7 @@ This table is part of acceptance criteria for user story: [https://github.com/eq
 |-
 | country 
 | Desc
-| AkerBP req
+| Equinor, AkerBP req
 |-
 | state 
 | State or province in which well is located
