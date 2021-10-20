@@ -458,7 +458,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/181 WELLBORE Frontend Update attributes in property window]
-|[https://github.com/equinor/witsml-explorer/milestone/13 m13 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/13 m13 COMPLETED]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 |x <! -- SLB Interested -->
