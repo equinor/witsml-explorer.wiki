@@ -145,7 +145,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/141 MudLog Object - API]
-|[https://github.com/equinor/witsml-explorer/milestone/5 m5 ONGOING]
+|[https://github.com/equinor/witsml-explorer/milestone/5 m5 Complete]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -158,7 +158,7 @@ How to use this table
 | <! -- KDI Development -->
 |-
 |[https://github.com/equinor/witsml-explorer/issues/155 MudLog Object - Frontend view]
-|[https://github.com/equinor/witsml-explorer/milestone/33 m33]
+|[https://github.com/equinor/witsml-explorer/milestone/33 m33 Ongoing]
 | <! -- AkerBP Interested -->
 | <! -- AkerBP Development -->
 | <! -- SLB Interested -->
@@ -166,7 +166,7 @@ How to use this table
 | <! -- TDE Interested  -->
 | <! -- TDE Development -->
 |x <! -- Equinor Interested  -->
-| <! -- Equinor Development -->
+|x <! -- Equinor Development -->
 | <! -- KDI Interested  -->
 | <! -- KDI Development -->
 |-
