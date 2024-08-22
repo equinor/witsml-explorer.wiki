@@ -1,0 +1,1 @@
+Please see [Readme.md](https://github.com/equinor/witsml-explorer/blob/main/README.md) for the most up to date documentation.
